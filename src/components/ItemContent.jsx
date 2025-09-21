@@ -6,7 +6,7 @@ const ItemContent = ({ title, price, image, quantity = 1, onIncrease, onDecrease
     
       <div className="flex items-center gap-4">
         <img
-          src={image || "https://via.placeholder.com/80"}
+          src={image || "https://cdn.vectorstock.com/i/1000v/03/22/blank-image-placeholder-icon-in-black-vector-43160322.avif"}
           alt={title}
           className="w-20 h-20 object-cover rounded"
         />
@@ -15,7 +15,7 @@ const ItemContent = ({ title, price, image, quantity = 1, onIncrease, onDecrease
           <h1 className="font-semibold">{title || "Title"}</h1>
           <p className="text-sm text-green-500">In stock</p>
 
-          {/* Quantity controls */}
+          
           <div className="flex items-center gap-2 mt-2">
             <button
               onClick={onDecrease}
